@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__playwright-test__browser_click",
+      "mcp__playwright-test__browser_close",
+      "mcp__playwright-test__generator_setup_page",
+      "mcp__playwright-test__browser_type",
+      "mcp__playwright-test__browser_verify_text_visible",
+      "mcp__playwright-test__browser_verify_element_visible",
+      "mcp__playwright-test__generator_read_log",
+      "mcp__playwright-test__generator_write_test",
+      "mcp__playwright-test__browser_verify_value",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "Bash(npm test)",
+      "Bash(npm run test:report:*)",
+      "Bash(npm run test:auth:*)",
+      "Bash(npm run test:smoke:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(npm run test:critical:*)",
+      "mcp__playwright-test__test_run",
+      "mcp__playwright-test__test_list",
+      "Bash(find:*)",
+      "mcp__playwright-test__test_debug"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "playwright-test"
+  ]
+}
